@@ -1,0 +1,279 @@
+:root {
+  --bg: #0a0f1f;
+  --card: #121a31;
+  --text: #f2f5ff;
+  --muted: #bcc6e6;
+  --primary: #2dd4bf;
+  --secondary: #60a5fa;
+  --border: #243052;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, system-ui, sans-serif;
+  background: linear-gradient(180deg, #070b15 0%, #0a0f1f 35%, #090d19 100%);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+.container {
+  width: min(1100px, 92vw);
+  margin: 0 auto;
+}
+
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  backdrop-filter: blur(10px);
+  background: rgb(10 15 31 / 82%);
+  border-bottom: 1px solid var(--border);
+}
+
+.nav-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.8rem 0;
+}
+
+.logo {
+  color: var(--text);
+  text-decoration: none;
+  font-weight: 800;
+}
+
+nav {
+  display: flex;
+  gap: 1rem;
+}
+
+nav a {
+  color: var(--muted);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+nav a:hover {
+  color: var(--text);
+}
+
+.menu-btn {
+  display: none;
+  background: transparent;
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 0.4rem 0.6rem;
+}
+
+.hero {
+  padding: 4rem 0 2rem;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 1.2rem;
+}
+
+.eyebrow {
+  color: var(--primary);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+}
+
+h1,
+h2,
+h3 {
+  line-height: 1.2;
+}
+
+h1 {
+  font-size: clamp(2rem, 5vw, 3rem);
+  margin: 0.35rem 0 0.8rem;
+}
+
+.hero-card,
+.card,
+.stat,
+.contact-form {
+  background: rgb(18 26 49 / 80%);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 1rem;
+}
+
+.match {
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+.match span {
+  color: var(--primary);
+}
+
+.muted {
+  color: var(--muted);
+}
+
+.btn {
+  display: inline-block;
+  border-radius: 10px;
+  padding: 0.7rem 1rem;
+  text-decoration: none;
+  font-weight: 700;
+  border: 1px solid transparent;
+}
+
+.btn-primary {
+  background: var(--primary);
+  color: #03100d;
+}
+
+.btn-secondary {
+  border-color: var(--secondary);
+  color: var(--text);
+}
+
+.hero-actions {
+  display: flex;
+  gap: 0.7rem;
+  margin-top: 1.2rem;
+}
+
+.section {
+  padding: 2.4rem 0;
+}
+
+.alt {
+  background: rgb(9 13 25 / 65%);
+}
+
+.cards {
+  display: grid;
+  gap: 1rem;
+}
+
+.news-grid,
+.players-grid,
+.competition-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.card a {
+  color: var(--secondary);
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.tags span {
+  font-size: 0.8rem;
+  border: 1px solid var(--border);
+  padding: 0.2rem 0.45rem;
+  border-radius: 999px;
+  color: var(--muted);
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.value {
+  margin: 0;
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--primary);
+}
+
+.label {
+  margin: 0;
+}
+
+.contact-form {
+  max-width: 500px;
+  display: grid;
+  gap: 0.7rem;
+}
+
+input {
+  padding: 0.7rem;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: #0d1427;
+  color: var(--text);
+}
+
+footer {
+  border-top: 1px solid var(--border);
+}
+
+.footer-wrap {
+  padding: 1rem 0;
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.footer-wrap a {
+  color: var(--secondary);
+}
+
+@media (max-width: 900px) {
+  .hero-grid,
+  .news-grid,
+  .players-grid,
+  .competition-grid,
+  .stats-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 680px) {
+  .menu-btn {
+    display: block;
+  }
+
+  nav {
+    position: absolute;
+    right: 4vw;
+    top: 56px;
+    background: #0f1730;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 0.7rem;
+    flex-direction: column;
+    min-width: 190px;
+    display: none;
+  }
+
+  nav.open {
+    display: flex;
+  }
+
+  .hero-grid,
+  .news-grid,
+  .players-grid,
+  .competition-grid,
+  .stats-grid,
+  .footer-wrap {
+    grid-template-columns: 1fr;
+    display: grid;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+  }
+}
