@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="FootSphere - Toute l'actualité du football, compétitions, joueurs et analyses."
+    />
+    <title>FootSphere | Le site 100% football</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar" id="accueil">
+      <div class="container nav-wrap">
+        <a class="logo" href="#accueil">⚽ FootSphere</a>
+        <button class="menu-btn" aria-label="Ouvrir le menu" id="menuBtn">☰</button>
+        <nav id="mainNav">
+          <a href="#actualites">Actualités</a>
+          <a href="#competitions">Compétitions</a>
+          <a href="#joueurs">Joueurs</a>
+          <a href="#stats">Stats</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-grid">
+          <div>
+            <p class="eyebrow">Le football, en direct</p>
+            <h1>Ton site complet sur le monde du foot</h1>
+            <p>
+              Résultats, analyses tactiques, focus joueurs, compétitions majeures et tendances du
+              football moderne.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#actualites">Voir les actus</a>
+              <a class="btn btn-secondary" href="#stats">Explorer les stats</a>
+            </div>
+          </div>
+          <div class="hero-card">
+            <h2>Match du jour</h2>
+            <p class="match">Paris FC <span>2 - 1</span> Marseille</p>
+            <p class="muted">Ligue 1 • 20:45 • Parc des Princes</p>
+            <ul>
+              <li>⚽ 17' Mbala</li>
+              <li>⚽ 64' Rios</li>
+              <li>⚽ 78' Benali</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="actualites">
+        <div class="container">
+          <h2>Actualités</h2>
+          <div class="cards news-grid">
+            <article class="card">
+              <h3>Mercato : le grand dossier de l'été</h3>
+              <p>
+                Les clubs européens s'activent pour renforcer leurs effectifs avant la reprise.
+              </p>
+              <a href="#">Lire l'article</a>
+            </article>
+            <article class="card">
+              <h3>Analyse tactique : pressing haut</h3>
+              <p>
+                Pourquoi de plus en plus d'équipes adoptent un pressing intense dès la perte de
+                balle.
+              </p>
+              <a href="#">Lire l'article</a>
+            </article>
+            <article class="card">
+              <h3>Jeunes talents à suivre</h3>
+              <p>
+                5 pépites de moins de 21 ans qui pourraient exploser cette saison.
+              </p>
+              <a href="#">Lire l'article</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section alt" id="competitions">
+        <div class="container">
+          <h2>Compétitions majeures</h2>
+          <div class="cards competition-grid">
+            <div class="card">
+              <h3>⚜️ Ligue 1</h3>
+              <p>Championnat français : intensité, rivalités et talents émergents.</p>
+            </div>
+            <div class="card">
+              <h3>🏆 Ligue des Champions</h3>
+              <p>La compétition reine en Europe, où les plus grands clubs s'affrontent.</p>
+            </div>
+            <div class="card">
+              <h3>🌍 Coupe du Monde</h3>
+              <p>L'événement planétaire où les nations écrivent l'histoire du football.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="joueurs">
+        <div class="container">
+          <h2>Joueurs à la une</h2>
+          <div class="cards players-grid">
+            <article class="card player">
+              <h3>Lucas Fernandes</h3>
+              <p>Milieu box-to-box • 24 ans</p>
+              <div class="tags"><span>Passe</span><span>Vision</span><span>Volume</span></div>
+            </article>
+            <article class="card player">
+              <h3>Yassine Kader</h3>
+              <p>Ailier gauche • 20 ans</p>
+              <div class="tags"><span>Vitesse</span><span>Dribble</span><span>Finition</span></div>
+            </article>
+            <article class="card player">
+              <h3>Marco Silva</h3>
+              <p>Défenseur central • 28 ans</p>
+              <div class="tags"><span>Relance</span><span>Duels</span><span>Leadership</span></div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section alt" id="stats">
+        <div class="container">
+          <h2>Statistiques clés</h2>
+          <div class="stats-grid">
+            <div class="stat">
+              <p class="value" data-target="124">0</p>
+              <p class="label">Buts cette semaine</p>
+            </div>
+            <div class="stat">
+              <p class="value" data-target="48">0</p>
+              <p class="label">Matches analysés</p>
+            </div>
+            <div class="stat">
+              <p class="value" data-target="350">0</p>
+              <p class="label">Joueurs suivis</p>
+            </div>
+            <div class="stat">
+              <p class="value" data-target="92">0</p>
+              <p class="label">Clubs référencés</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="contact">
+        <div class="container">
+          <h2>Contact & Newsletter</h2>
+          <form class="contact-form" id="newsletterForm">
+            <label for="email">Ton email</label>
+            <input id="email" type="email" placeholder="exemple@mail.com" required />
+            <button type="submit" class="btn btn-primary">S'abonner</button>
+            <p id="formMessage" class="muted"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container footer-wrap">
+        <p>© 2026 FootSphere. Tous droits réservés.</p>
+        <a href="#accueil">Retour en haut ↑</a>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
